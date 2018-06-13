@@ -11,5 +11,6 @@ MarkdownPad 2
 
 3.如何设置标题
 
-通过#的个数设置标题级别
+通过#的个数设置标题级别，后面控一个空接标题
+![](C:\Users\Administrator\Desktop\标题.PNG)
 
