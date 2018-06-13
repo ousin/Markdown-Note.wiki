@@ -1,5 +1,8 @@
 Welcome to the Markdown-Note wiki!
 
+[TOC]  
+
+
 ## 1.为什么使用markdown
 
 专注于内容，不用为排版而劳心费神。
@@ -40,9 +43,28 @@ MarkdownPad 2
 使用三个或者三个以上的`-`或者`*`
 
 ## 8.超链接  
-`[超链接名字]（超链接地址）  `
+`[超链接名字]（超链接地址）  `  
+
 例如  
-`[github](https:/github.com/ousin/Markdown-Note/)`  
+`[github](https:/github.com/ousin/Markdown-Note/)` 
+[github](https:/github.com/ousin/Markdown-Note/)
+
+## 9.列表  
+无序列表使用 `-` `+` `*` 任何一种即可，注意符号和名称之间要使用一个空格分隔  
+`* 列表`  
+* 列表  
+
+有序列表使用数字加`.`，同样符号和名称之间要用一个空格分隔
+`1. 列表`  
+1. 列表  
+
+二级嵌套列表数字和`.`中间加一个空格
+`1. 列表`  
+`1 . 列表`  
+1. 列表  
+1 . 列表  
+
+
 
 
 
